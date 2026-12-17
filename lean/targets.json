@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-004022-B41B-StrictGrowthOfTheGuaranteedCliqueExponent",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fcf35013aabe591c52b1f105a0b562f8abede79395e3773ff65970985362eafd",
+      "source": {
+        "revision": "a1c56fe77327663d586cdf73c1f65927a5557791",
+        "path": "README.md",
+        "sha256": "26b0d2e0dfa59ff4a5eebdd4e3bb27342d9acf81ab92168dbe8f2c749ddaead4",
+        "authors": [
+          "Paul Erdős",
+          "Ralph J. Faudree",
+          "Cecil C. Rousseau",
+          "Richard H. Schelp"
+        ],
+        "locator": "Erdős Problems, Problem 667, main question from “Let” through “strictly increasing function of q”, and the attribution paragraph immediately below.",
+        "prior_credit": "Erdős Problems credits Paul Erdős, Ralph J. Faudree, Cecil C. Rousseau, and Richard H. Schelp with posing the question. Formal Conjectures records the full strict-monotonicity question. Its linked formal results cover ordinary monotonicity and special cases."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each fixed pair of positive integers $p$ and $q$, let $\\mathcal{G}_{n;p,q}$ be the family of simple graphs on $n$ vertices in which every set of $p$ vertices spans at least $q$ edges.\n\nWrite $\\omega(G)$ for the clique number of $G$. Whenever the family is nonempty, the largest clique size guaranteed in every admissible graph is\n\n$$H(n;p,q)=\\min_{G\\in\\mathcal{G}_{n;p,q}}\\omega(G).$$\n\nFor the thresholds compared below, define the growth exponent by\n\n$$c(p,q)=\\liminf_{n\\to\\infty}\\frac{\\log H(n;p,q)}{\\log n}.$$\n\nFor each fixed $p$, is $c(p,q)$ strictly increasing in the integer $q$ on the range $1\\le q\\le\\binom{p-1}{2}+1$? Equivalently, must $c(p,q_1)<c(p,q_2)$ whenever $1\\le q_1<q_2\\le\\binom{p-1}{2}+1$?",
+          "title": "Does the guaranteed clique exponent increase strictly with the local edge threshold?",
+          "value": "The formal statement fixes the extremum over all admissible graphs, the lower limiting exponent, and the threshold interval. It asks whether strengthening the local edge requirement increases that exponent for every pair of distinct thresholds in the interval."
+        },
+        "zh": {
+          "statement": "给定正整数 $p$ 和 $q$，设 $\\mathcal{G}_{n;p,q}$ 是所有满足以下条件的 $n$ 顶点简单图组成的集合。任取 $p$ 个顶点，它们诱导的子图至少有 $q$ 条边。\n\n用 $\\omega(G)$ 表示图 $G$ 的团数。当该集合非空时，所有满足条件的图都能保证含有的最大团大小为\n\n$$H(n;p,q)=\\min_{G\\in\\mathcal{G}_{n;p,q}}\\omega(G).$$\n\n对下文所比较的门槛，定义增长指数\n\n$$c(p,q)=\\liminf_{n\\to\\infty}\\frac{\\log H(n;p,q)}{\\log n}.$$\n\n对每个固定的 $p$，在整数范围 $1\\le q\\le\\binom{p-1}{2}+1$ 内，$c(p,q)$ 是否随 $q$ 严格递增？也就是说，只要 $1\\le q_1<q_2\\le\\binom{p-1}{2}+1$，是否必有 $c(p,q_1)<c(p,q_2)$？",
+          "title": "提高局部边数下限时，可保证的最大团大小的增长指数是否严格递增？",
+          "value": "形式化命题明确了对所有符合条件的图所取的极值、下极限增长指数以及门槛的取值区间。它要求对区间中的任意两个不同门槛，较强的局部边数条件都给出严格更大的指数。"
+        }
+      }
+    }
+  }
 }
